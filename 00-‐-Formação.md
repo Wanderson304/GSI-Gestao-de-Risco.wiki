@@ -4,6 +4,12 @@ Associado a [GCN](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Inf
 Associado a [GSTI Governança de TI](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Mapa-de-Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Mapa-de-Riscos) <br>
 
+Associado a [GSTI-Governaca-de-TI](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/Auditoria) <br>
+Associado a [Analiese-de-Risco](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Analiese-de-Risco) <br>
+Associado a [GSI-Gestao-de-Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Forma%C3%A7%C3%A3o/) <br>
+Associado a [Gestão de contigência](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Contingencia) <br>
+Associado a [Auditoria de TI](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Auditoria-de-TI) <br>
+
 [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=k_lI41XTmQY) <br>
 [Curso Grátis de Gestão de Riscos ](https://www.youtube.com/watch?v=m2XXLxRtwT8&list=PLOtwMQN_J2c8XmDYLF4IfeQDUmV1eJgMS) <br>
 [Gestão de Riscos de Segurança de TI](https://www.youtube.com/watch?v=VXMLaX2asuM) <br>
