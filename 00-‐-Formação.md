@@ -9,6 +9,7 @@ Associado a [Analiese-de-Risco](https://github.com/Wanderson304/GSI-Gestao-da-Se
 Associado a [GSI-Gestao-de-Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Forma%C3%A7%C3%A3o/) <br>
 Associado a [Gestão de contigência](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Contingencia) <br>
 Associado a [Auditoria de TI](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Auditoria-de-TI) <br>
+Associado a [Auditoria](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/Auditoria) <br>
 Associado a [Gestão FInaceira SOX](https://github.com/Wanderson304/Gest-o-Financeira/wiki/5.1-%E2%80%90-SOX) <br>
 
 [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=k_lI41XTmQY) <br>
