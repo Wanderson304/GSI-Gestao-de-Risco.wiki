@@ -37,4 +37,5 @@ Associado a [Gestão FInaceira SOX](https://github.com/Wanderson304/Gest-o-Finan
 
 [Manuais – Auditoria Interna](https://repositorio.cgu.gov.br/handle/1/44962) <br>
 [Planilhas de Sustentabilidade](https://www.youtube.com/playlist?list=PLA7ss6KWftkj5zVz23ZGrWSYXqhUWLT_u) <br>
+[Workshoping em riesco](https://www.cedin.com.br/gestao-de-riscos-organizacionais-com-foco-na-iso-31000/) <br>
 
