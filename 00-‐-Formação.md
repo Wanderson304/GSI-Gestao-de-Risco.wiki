@@ -11,6 +11,7 @@ Associado a [Gestão de contigência](https://github.com/Wanderson304/GSI-Gestao
 Associado a [Auditoria de TI](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Auditoria-de-TI) <br>
 Associado a [Auditoria](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/Auditoria) <br>
 Associado a [Gestão FInaceira SOX](https://github.com/Wanderson304/Gest-o-Financeira/wiki/5.1-%E2%80%90-SOX) <br>
+Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COSO) <br>
 
 [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=k_lI41XTmQY) <br>
 [Curso Grátis de Gestão de Riscos ](https://www.youtube.com/watch?v=m2XXLxRtwT8&list=PLOtwMQN_J2c8XmDYLF4IfeQDUmV1eJgMS) <br>
