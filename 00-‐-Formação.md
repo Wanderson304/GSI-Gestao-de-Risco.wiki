@@ -16,6 +16,7 @@ Associado a [Gestão FInaceira SOX](https://github.com/Wanderson304/Gest-o-Finan
 [Curso Grátis de Gestão de Riscos ](https://www.youtube.com/watch?v=m2XXLxRtwT8&list=PLOtwMQN_J2c8XmDYLF4IfeQDUmV1eJgMS) <br>
 [Gestão de Riscos de Segurança de TI](https://www.youtube.com/watch?v=VXMLaX2asuM) <br>
 
+0 - [Gerenciamento de Riscos](https://www.udemy.com/course/gerenciamento-de-riscos/?utm_source=adwords&utm_medium=udemyads&utm_campaign=LongTail_new_la.PT_cc.BR&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=&utm_content=deal4584&utm_term=_._ag_118044111282_._ad_491671393366_._kw__._de_c_._dm__._pl__._ti_aud-669140681723%3Adsa-1131315795268_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YAOA-kyMJ64jhzkWfZol7Nlm5qC3xoNgNwwcXlISUMrjAf2sk0prUhoCYK8QAvD_BwE&couponCode=2021PM25) <br>
 1 - [COSO | Gestão de Risco Corporativo](https://www.udemy.com/course/coso-gestao-de-risco-corporativo/) <br>
 2 - [Elaboração de um Programa de Gerenciamento de Risco - P.G.R](https://www.udemy.com/course/elaboracao-de-um-programa-de-gerenciamento-de-risco-pgr/) <br>
 3 - [Risk Management for Cybersecurity and IT Managers](https://www.udemy.com/course/risk-management-for-cybersecurity/) <br>
