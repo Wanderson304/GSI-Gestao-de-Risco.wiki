@@ -20,7 +20,8 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 0 - [Gerenciamento de Riscos](https://www.udemy.com/course/gerenciamento-de-riscos/?utm_source=adwords&utm_medium=udemyads&utm_campaign=LongTail_new_la.PT_cc.BR&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=&utm_content=deal4584&utm_term=_._ag_118044111282_._ad_491671393366_._kw__._de_c_._dm__._pl__._ti_aud-669140681723%3Adsa-1131315795268_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=CjwKCAjwjsi4BhB5EiwAFAL0YAOA-kyMJ64jhzkWfZol7Nlm5qC3xoNgNwwcXlISUMrjAf2sk0prUhoCYK8QAvD_BwE&couponCode=2021PM25) <br>
 1 - [COSO | Gestão de Risco Corporativo](https://www.udemy.com/course/coso-gestao-de-risco-corporativo/) <br>
 2 - [Elaboração de um Programa de Gerenciamento de Risco - P.G.R](https://www.udemy.com/course/elaboracao-de-um-programa-de-gerenciamento-de-risco-pgr/) <br>
-3 - [Avaliação de Riscos - Abordagem prática baseada na ISO 31000](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Avalia%C3%A7%C3%A3o-de-Risco) <br>
+3.1 - [Avaliação de Riscos - Abordagem prática baseada na ISO 31000](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Avalia%C3%A7%C3%A3o-de-Risco) <br>
+3.2 - [Gestão de Processos, Riscos Controles e Indicadores](https://www.produtividademaxima.com/curso-gestao-de-processos-riscos-controles/) <br>
 4 - [Gestão de Riscos conforme ISO 31000](https://www.udemy.com/course/gestao-de-riscos-conforme-iso-31000/?couponCode=2021PM25) <br>
 5 - [Aprenda Gestão Integrada de Riscos - Análise Bow Tie](https://www.udemy.com/course/aprenda-gestao-de-riscos-analise-bow-tie/) <br>
 
