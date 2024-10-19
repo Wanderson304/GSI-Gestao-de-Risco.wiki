@@ -12,8 +12,8 @@ Associado a [Auditoria](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wik
 Associado a [Gestão FInaceira SOX](https://github.com/Wanderson304/Gest-o-Financeira/wiki/5.1-%E2%80%90-SOX) <br>
 Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COSO) <br>
 
-0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=k_lI41XTmQY) - 35:00<br>
-0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=qwTZKdq1sDI&list=PLKlt_P6AJEI4G3JiOYJY-dhiuXueaVuSw) 
+0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=k_lI41XTmQY) - OK<br>
+0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=qwTZKdq1sDI&list=PLKlt_P6AJEI4G3JiOYJY-dhiuXueaVuSw) - ...
 
 0.2 - [Curso Grátis de Gestão de Riscos ](https://www.youtube.com/watch?v=m2XXLxRtwT8&list=PLOtwMQN_J2c8XmDYLF4IfeQDUmV1eJgMS) <br>
 0.2 - [Gestão de Riscos de Segurança de TI](https://www.youtube.com/watch?v=VXMLaX2asuM) <br>
