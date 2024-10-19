@@ -3,7 +3,7 @@
 Associado a [GCN](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-continuidade-de-neg%C3%B3cios-(GCN)) <br>
 Associado a [Mapa-de-Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Mapa-de-Riscos) <br>
 
-Associado a [GSTI-Governaca-de-TI](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/Auditoria) <br>
+Associado a [GSTI-Governaca-de-TI](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-GRC) <br>
 Associado a [Analiese-de-Risco](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Analiese-de-Risco) <br>
 Associado a [GSI-Gestao-de-Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Forma%C3%A7%C3%A3o/) <br>
 Associado a [Gestão de contigência](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Contingencia) <br>
