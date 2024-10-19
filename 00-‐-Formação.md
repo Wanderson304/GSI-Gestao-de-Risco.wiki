@@ -31,6 +31,9 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 [Matriz de Riscos (Matriz de Probabilidade e Impacto)](https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/) <br>
 [Matrizes de Riscos: aprimore suas avaliações de riscos de forma simples e clara](https://www.youtube.com/watch?v=m9cwjXSyy70) <br>
 
+[MATRIZ DE RISCOS EXCEL - Parte - 1](https://www.youtube.com/watch?v=mkhSLGp2ceg) <br>
+[MATRIZ DE RISCOS EXCEL - Parte - 2](https://www.youtube.com/watch?v=guRChtcjxW4) <br>
+
 [Planilha de Matriz de Riscos ESG Vídeo Tutorial](https://www.youtube.com/watch?v=CYtOdHiGcY4) <br>
 [Planilha de MATRIZ de RISCOS: controle os RISCOS do seu NEGÓCIO FACILMENTE](https://www.youtube.com/watch?v=Qt0xLxYotzA) <br>
 [PGR NA PRÁTICA COM EXCEL](https://www.youtube.com/watch?v=Vnt9ymBUDMk&list=PLRoZGMzHcJDJFSHAKbl7zyncyXNG2eH_A) <br>
