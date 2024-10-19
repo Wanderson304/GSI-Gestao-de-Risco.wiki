@@ -21,7 +21,7 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 1 - [COSO | Gestão de Risco Corporativo](https://www.udemy.com/course/coso-gestao-de-risco-corporativo/) <br>
 2 - [Elaboração de um Programa de Gerenciamento de Risco - P.G.R](https://www.udemy.com/course/elaboracao-de-um-programa-de-gerenciamento-de-risco-pgr/) <br>
 3 - [Risk Management for Cybersecurity and IT Managers](https://www.udemy.com/course/risk-management-for-cybersecurity/) <br>
-4 - [ISO 31000 - Enterprise Risk Management for the Professional](https://www.udemy.com/course/iso-31000_2018-risk-management/) <br>
+4 - [Gestão de Riscos conforme ISO 31000](https://www.udemy.com/course/gestao-de-riscos-conforme-iso-31000/?couponCode=2021PM25) <br>
 5 - [Aprenda Gestão Integrada de Riscos - Análise Bow Tie](https://www.udemy.com/course/aprenda-gestao-de-riscos-analise-bow-tie/) <br>
 
 [Matriz de Risco para PGR em Planilha](https://sistemaeso.com.br/conteudos/planilha-metodologias-matriz-de-risco-para-pgr#:~:text=A%20Matriz%20de%20Risco%20%C3%A9,uma%20probabilidade%20em%20cada%20risco.) <br>
