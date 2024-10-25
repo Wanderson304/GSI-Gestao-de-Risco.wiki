@@ -41,6 +41,10 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 [Como criar uma Matriz de Riscos 5x5 no Power BI (Iniciante)](https://www.youtube.com/watch?v=b7URJ5kJrsQ) <br>
 [Matriz de riscos no Power BI](https://www.youtube.com/watch?v=pAPK7vT1mLw) <br>
 
+**Livro**
+
+[[MANUAL DE GESTÃO DE RISCOS, CONTROLES INTERNOSE INTEGRIDADE]] - Estar no Sharepoint <br>
+
 **Outros**
 
 [Manuais – Auditoria Interna](https://repositorio.cgu.gov.br/handle/1/44962) <br>
