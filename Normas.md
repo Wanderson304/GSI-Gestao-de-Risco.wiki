@@ -33,6 +33,8 @@ _**ISO 19600 - Conformidade e Ética**_
 [SAIBA MAIS AQUI](https://www.i9ce.com.br/iso-19600-2/?cn-reloaded=1)<br> 
 [MANUAL](https://revistaseletronicas.fmu.br/index.php/RMGC/article/download/1905/1370/6467) <br>
 
+CONJUNTO DE NORMAS DE GESTÃO DE RISCOS <br>
+
 ![image](https://github.com/user-attachments/assets/3febeab3-02d8-42ba-aef6-91c0cff2f05b)
 Créditos: [Luiz Fernando Castilho](https://www.youtube.com/watch?v=J8tJ9JZvxmg&list=PLvuCUpGxDPkOpqOv8QPBumPSbh7aY7fV7&index=5) <br>
 
