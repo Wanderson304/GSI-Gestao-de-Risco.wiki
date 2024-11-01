@@ -15,7 +15,7 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 00 - [Estrutura de gerenciamento de risco (RMF): uma visão geral](https://www.varonis.com/pt-br/blog/estrutura-de-gerenciamento-de-risco-rmf-uma-visao-geral-1) <br>
 00 - [Gestão de Risco na Gestão Pública](https://repositorio.enap.gov.br/bitstream/1/4088/1/Modulo%201-Estruturas%20de%20Gerenciamento%20e%20Bases.pdf) <br>
 
-0.0 - [Curso rápido ISO 31000:2024](https://www.youtube.com/watch?v=vlh3DcK1T2A&list=PLvuCUpGxDPkOpqOv8QPBumPSbh7aY7fV7&index=3) - Aula 21 - ... <br>
+0.0 - [Curso rápido ISO 31000:2024](https://www.youtube.com/watch?v=vlh3DcK1T2A&list=PLvuCUpGxDPkOpqOv8QPBumPSbh7aY7fV7&index=3) - Aula 25 - ... <br>
 0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=k_lI41XTmQY) - OK<br>
 0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=qwTZKdq1sDI&list=PLKlt_P6AJEI4G3JiOYJY-dhiuXueaVuSw) - ...
 
