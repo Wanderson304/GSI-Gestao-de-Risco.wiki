@@ -17,7 +17,7 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 
 0.0 - [Curso rápido ISO 31000:2024](https://www.youtube.com/watch?v=vlh3DcK1T2A&list=PLvuCUpGxDPkOpqOv8QPBumPSbh7aY7fV7&index=3) - OK <br>
 0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=k_lI41XTmQY) - OK<br>
-0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=qwTZKdq1sDI&list=PLKlt_P6AJEI4G3JiOYJY-dhiuXueaVuSw) - Aula 05 - 00:00:00
+0.1 - [Gerência de TI - Gestão de Risco](https://www.youtube.com/watch?v=qwTZKdq1sDI&list=PLKlt_P6AJEI4G3JiOYJY-dhiuXueaVuSw) - Aula 06 - 00:00:00
 
 0.2 - [Curso Grátis de Gestão de Riscos ](https://www.youtube.com/watch?v=m2XXLxRtwT8&list=PLOtwMQN_J2c8XmDYLF4IfeQDUmV1eJgMS) <br>
 0.2 - [Gestão de Riscos de Segurança de TI](https://www.youtube.com/watch?v=VXMLaX2asuM) <br>
