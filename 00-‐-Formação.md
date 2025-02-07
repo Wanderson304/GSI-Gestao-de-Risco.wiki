@@ -40,6 +40,7 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 
 [Planilha de Matriz de Riscos ESG Vídeo Tutorial](https://www.youtube.com/watch?v=CYtOdHiGcY4) <br>
 [Planilha de MATRIZ de RISCOS: controle os RISCOS do seu NEGÓCIO FACILMENTE](https://www.youtube.com/watch?v=Qt0xLxYotzA) <br>
+[Planilha de MATRIZ de RISCOS - Exemplo area da Saúde](https://www.youtube.com/watch?v=2leaAmVdWxU) <br>
 [PGR NA PRÁTICA COM EXCEL](https://www.youtube.com/watch?v=Vnt9ymBUDMk&list=PLRoZGMzHcJDJFSHAKbl7zyncyXNG2eH_A) <br>
 [Como criar uma Matriz de Riscos 5x5 no Power BI (Iniciante)](https://www.youtube.com/watch?v=b7URJ5kJrsQ) <br>
 [Matriz de riscos no Power BI](https://www.youtube.com/watch?v=pAPK7vT1mLw) <br>
