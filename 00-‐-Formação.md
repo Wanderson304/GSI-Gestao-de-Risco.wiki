@@ -34,6 +34,7 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 [Modelo de Matriz de Risco](https://repositorio.cgu.gov.br/handle/1/44985) <br>
 [Matriz de Riscos (Matriz de Probabilidade e Impacto)](https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/) <br>
 [Matrizes de Riscos: aprimore suas avaliações de riscos de forma simples e clara](https://www.youtube.com/watch?v=m9cwjXSyy70) <br>
+[Como fazer uma matriz de riscos - Curso Grátis Gestão de Riscos](https://www.youtube.com/watch?v=Img7aaZYeMI&list=PLOtwMQN_J2c8XmDYLF4IfeQDUmV1eJgMS&index=12) - [[TOP]]<br>
 
 [MATRIZ DE RISCOS EXCEL - Parte - 1](https://www.youtube.com/watch?v=mkhSLGp2ceg) <br>
 [MATRIZ DE RISCOS EXCEL - Parte - 2](https://www.youtube.com/watch?v=guRChtcjxW4) <br>
