@@ -31,6 +31,7 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 5 - [Aprenda Gestão Integrada de Riscos - Análise Bow Tie](https://www.udemy.com/course/aprenda-gestao-de-riscos-analise-bow-tie/) <br>
 
 [Matriz de Risco para PGR em Planilha](https://sistemaeso.com.br/conteudos/planilha-metodologias-matriz-de-risco-para-pgr#:~:text=A%20Matriz%20de%20Risco%20%C3%A9,uma%20probabilidade%20em%20cada%20risco.) <br>
+[COMO FAZER UMA MATRIZ DE RISCO DE UM JEITO SIMPLES E FÁCIL](https://www.youtube.com/watch?v=26VP1HjiIVQ) <br>
 [Modelo de Matriz de Risco](https://repositorio.cgu.gov.br/handle/1/44985) <br>
 [Matriz de Riscos (Matriz de Probabilidade e Impacto)](https://ferramentasdaqualidade.org/matriz-de-riscos-matriz-de-probabilidade-e-impacto/) <br>
 [Matrizes de Riscos: aprimore suas avaliações de riscos de forma simples e clara](https://www.youtube.com/watch?v=m9cwjXSyy70) <br>
