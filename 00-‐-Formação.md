@@ -52,9 +52,14 @@ Associado a [COSO](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/COS
 
 [[MANUAL DE GESTÃO DE RISCOS, CONTROLES INTERNOSE INTEGRIDADE]] - Estar no Sharepoint <br>
 
+**Séries e Palestras**
+
+[Workshoping em riesco](https://www.cedin.com.br/gestao-de-riscos-organizacionais-com-foco-na-iso-31000/) <br>
+[Global Risk Insights](https://www.youtube.com/watch?v=nhjzU0IJz-k&list=PL1-VHUdOXEboe-bVu53u1G6yXIxC0Cm2_&index=7) <br>
+
 **Outros**
 
 [Manuais – Auditoria Interna](https://repositorio.cgu.gov.br/handle/1/44962) <br>
 [Planilhas de Sustentabilidade](https://www.youtube.com/playlist?list=PLA7ss6KWftkj5zVz23ZGrWSYXqhUWLT_u) <br>
-[Workshoping em riesco](https://www.cedin.com.br/gestao-de-riscos-organizacionais-com-foco-na-iso-31000/) <br>
+
 
