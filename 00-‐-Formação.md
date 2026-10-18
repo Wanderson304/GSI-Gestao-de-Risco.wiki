@@ -1,6 +1,7 @@
 **Formação**
 
-Associado a [GCN](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-continuidade-de-neg%C3%B3cios-(GCN)) <br>
+Associado a [Segurança Privada/Gerenciamento de Riscos](https://github.com/Wanderson304/Gestao-de-Seguranca-Privada/wiki/05-%E2%80%90-Gerenciamento-de-Riscos) <br>
+Associado a [GCN - Continuidade de Negocio](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-continuidade-de-neg%C3%B3cios-(GCN)) <br>
 Associado a [Mapa-de-Riscos](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Mapa-de-Riscos) <br>
 
 Associado a [GSTI-Governaca-de-TI](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki) <br>
